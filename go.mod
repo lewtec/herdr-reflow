@@ -3,7 +3,7 @@ module github.com/lewtec/herdr-reflow
 go 1.27.1
 
 require (
-	github.com/lewtec/lewkit v0.0.0-20261130004055-2f95f3ff1199
+	github.com/lewtec/lewkit v0.0.0-20261205213455-4524938a03de
 	github.com/stretchr/testify v1.12.1
 )
 
