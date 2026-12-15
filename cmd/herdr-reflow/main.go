@@ -8,10 +8,10 @@ import (
 
 	"github.com/lewtec/herdr-reflow/pkg/herdr"
 	"github.com/lewtec/lewkit/x/cmd"
+	"github.com/lewtec/lewkit/x/driver/thread"
 	"github.com/lewtec/lewkit/x/logging"
 	"github.com/lewtec/lewkit/x/taskgroup"
 	"github.com/lewtec/lewkit/x/taskgroup/progress"
-	"github.com/lewtec/lewkit/x/thread"
 )
 
 func main() {
