@@ -24,8 +24,8 @@ github.com/clipperhouse/uax29/v2 v2.7.0 h1:+gs4oBZ2gPfVrKPthwbMzWZDaAFPGYK72F0NJ
 github.com/clipperhouse/uax29/v2 v2.7.0/go.mod h1:EFJ2TJMRUaplDxHKj1qAEhCtQPW2tJSwu5BF98AuoVM=
 github.com/ebitengine/purego v0.11.0 h1:jhp/D+Nyv7UUW8HAcmcjt2N2rYrYi9m3SL21k0Ua/NI=
 github.com/ebitengine/purego v0.11.0/go.mod h1:DCHPP08djqhNSoTfImcnHYQRZmd0qhakvrozqaEYhGQ=
-github.com/lewtec/lewkit v0.0.0-20261205213455-4524938a03de h1:8ynMLUGKsD7J1CbprTIAgx2BLaUKbwfP8fzkUWKaVog=
-github.com/lewtec/lewkit v0.0.0-20261205213455-4524938a03de/go.mod h1:iBUzZdu3M5wjA7JQV0FLeM+SE8BeYz2WeLD/27BUuhQ=
+github.com/lewtec/lewkit v0.0.0-20261216122621-f01be884f759 h1:mcXVkvsFwGLdG3IDzvIudFSqPBJisEPOizU9Ifdg6z8=
+github.com/lewtec/lewkit v0.0.0-20261216122621-f01be884f759/go.mod h1:iBUzZdu3M5wjA7JQV0FLeM+SE8BeYz2WeLD/27BUuhQ=
 github.com/lucasb-eyer/go-colorful v1.4.0 h1:UtrWVfLdarDgc44HcS7pYloGHJUjHV/4FwW4TvVgFr4=
 github.com/lucasb-eyer/go-colorful v1.4.0/go.mod h1:R4dSotOR9KMtayYi1e77YzuveK+i7ruzyGqttikkLy0=
 github.com/mattn/go-runewidth v0.0.30 h1:+KUuiDA4fF0R1p5FeueHefjDm+GIM+kWfFnDjybOPgk=
